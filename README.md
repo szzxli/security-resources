@@ -44,6 +44,7 @@ This is a living document to host and contain links and resources for online war
 * [Viblo CTF](https://ctf.viblo.asia) - Various amazing CTF challenges, in many different categories. Has both Practice mode and Contest mode.
 * [W3Challs](https://w3challs.com) - A penetration testing training platform, which offers various computer challenges, in various categories.
 * [WebHacking](http://webhacking.kr) - Hacking challenges for web.
+* [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Hands-on blue-team labs: mini-SOC, phishing/IOC analysis, and KEV threat-hunting packs (87 packs, 268 CVEs tracked against CISA KEV), synthetic data only.
 
 #### Tools
 
